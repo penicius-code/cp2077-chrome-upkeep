@@ -20,7 +20,7 @@ Chrome Upkeep 1.0.0 to 1.3.0 were built on game version 2.31; from 1.4.0 the mod
 - Setting "Repair time (%)" (25 to 200, default 100) for the repair time in the chair. "Surgery time (%)" still covers only installing and removing implants.
 - Clinic window: canister price and carry limit come from the script; a dose shows its duration and says when one canister is not enough.
 
-Compile: 0 errors on 2.5. Not yet play-tested.
+Compile: 0 errors on 2.5. Tested in game, not extensively.
 
 ## Chrome Upkeep 1.7.2 - 2026-11-23
 ### Fixed
